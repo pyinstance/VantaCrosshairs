@@ -1,0 +1,64 @@
+{
+  "name": "vanta-crosshair",
+  "version": "1.8.5",
+  "private": true,
+  "description": "Vanta Crosshair - custom desktop crosshair overlay and local library.",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "npm-run-all -p dev:renderer dev:electron",
+    "dev:renderer": "vite --host 127.0.0.1 --port 5197 --strictPort",
+    "dev:electron": "wait-on tcp:5197 && tsc -p tsconfig.electron.json && cross-env VITE_DEV_SERVER_URL=http://127.0.0.1:5197 electron .",
+    "build": "tsc -p tsconfig.electron.json && tsc -b && vite build",
+    "dist": "npm run build && electron-builder",
+    "check": "tsc -p tsconfig.electron.json --noEmit && tsc -b --pretty false",
+    "start": "tsc -p tsconfig.electron.json && electron ."
+  },
+  "dependencies": {
+    "lucide-react": "latest",
+    "motion": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "latest",
+    "cross-env": "latest",
+    "electron": "latest",
+    "electron-builder": "latest",
+    "npm-run-all": "latest",
+    "typescript": "latest",
+    "vite": "latest",
+    "wait-on": "latest"
+  },
+  "build": {
+    "appId": "app.vanta.crosshair",
+    "productName": "Vanta Crosshair",
+    "asar": true,
+    "files": [
+      "dist/**",
+      "dist-electron/**",
+      "package.json",
+      "build-resources/**"
+    ],
+    "directories": {
+      "output": "release",
+      "buildResources": "build-resources"
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "artifactName": "Vanta-Crosshair-Setup-${version}.${ext}",
+      "icon": "build-resources/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}
