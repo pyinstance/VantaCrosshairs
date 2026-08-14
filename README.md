@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pyinstance/VantaCrosshair/stargazers"><img src="https://img.shields.io/github/stars/pyinstance/VantaCrosshair?style=flat-square&label=stars" alt="GitHub stars"></a>
-  <a href="https://github.com/pyinstance/VantaCrosshair/network/members"><img src="https://img.shields.io/github/forks/pyinstance/VantaCrosshair?style=flat-square&label=forks" alt="GitHub forks"></a>
-  <a href="https://github.com/pyinstance/VantaCrosshair/commits"><img src="https://img.shields.io/github/last-commit/pyinstance/VantaCrosshair?style=flat-square&label=last%20commit" alt="Last commit"></a>
+  <a href="https://github.com/pyinstance/VantaCrosshairs/stargazers"><img src="https://img.shields.io/github/stars/pyinstance/VantaCrosshair?style=flat-square&label=stars" alt="GitHub stars"></a>
+  <a href="https://github.com/pyinstance/VantaCrosshairs/network/members"><img src="https://img.shields.io/github/forks/pyinstance/VantaCrosshairs?style=flat-square&label=forks" alt="GitHub forks"></a>
+  <a href="https://github.com/pyinstance/VantaCrosshairs/commits"><img src="https://img.shields.io/github/last-commit/pyinstance/VantaCrosshairs?style=flat-square&label=last%20commit" alt="Last commit"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-111111?style=flat-square" alt="Windows">
   <img src="https://img.shields.io/badge/version-1.8.5-e63946?style=flat-square" alt="Version">
 </p>
